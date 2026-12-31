@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*.zip
+*.bin
+*.npy
+*.npz
+*.pt
+.venv/
+weights/
+cache/
+results/
+data/
+project5/
+train.txt
+test_without_label.txt
+.DS_Store
